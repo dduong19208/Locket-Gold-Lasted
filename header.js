@@ -1,7 +1,3 @@
-/***********************************************
-> deleteHeader by Duy Duong
-***********************************************/	
-
 const version = 'V1.0.3';
 
 function setHeaderValue(e, a, d) {
@@ -14,5 +10,4 @@ setHeaderValue(modifiedHeaders, "X-RevenueCat-ETag", "");
 console.log("Modified Headers:", JSON.stringify(modifiedHeaders));
 $done({ headers: modifiedHeaders });
 
-// ========= Duy Duong ========= //
 
